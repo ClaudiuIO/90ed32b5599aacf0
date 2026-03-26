@@ -1,0 +1,263 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Claudiu Ionescu",
+    "label": "Senior Full Stack Engineer",
+    "image": "",
+    "email": "claudijon@gmail.com",
+    "phone": "+1-609-800-2528",
+    "url": "https://claudiu.io",
+    "summary": "Full-stack engineer with 15+ years of experience specializing in Node.js, TypeScript, and AWS serverless architectures. I have a proven track record of building complex systems from scratch, including inventory management platforms, real-time scrapers, and automated repricing tools. My technical background is complemented by leadership training (Landmark TMLP) and experience managing international development teams.",
+    "location": {
+      "address": "1401 SW 22nd St",
+      "postalCode": "33145",
+      "city": "Miami",
+      "countryCode": "US",
+      "region": "Florida"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "claudiu-io",
+        "url": "https://www.linkedin.com/in/claudiu-io/"
+      },
+      {
+        "network": "GitHub",
+        "username": "ClaudiuIO",
+        "url": "https://github.com/ClaudiuIO/"
+      },
+      {
+        "network": "Email",
+        "username": "hello@claudiu.io",
+        "url": "mailto:hello@claudiu.io"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Flashpricer",
+      "position": "Senior Software Engineer",
+      "url": "https://flashpricer.com/",
+      "startDate": "2024-04-01",
+      "endDate": "2026-01-12",
+      "summary": "Contributing to the development of a high-speed automated repricing engine for e-commerce marketplaces, focusing on feature expansion and platform stability within a serverless architecture.",
+      "highlights": [
+        "Engineered a full-stack Chrome Extension using React and Mantine to provide real-time WFS/FBA fee calculations, profit analysis, and competitor insights for Amazon and Walmart sellers.",
+        "Developing full-stack features using React and the Remix framework with the Mantine UI library.",
+        "Contributing to backend logic and API development powered by AWS Lambda and PostgreSQL.",
+        "Utilizing SST (Serverless Stack) for streamlined deployment and infrastructure management on AWS.",
+        "Collaborating on bug fixes and performance optimizations for the core repricing engine."
+      ]
+    },
+    {
+      "name": "OAGenius",
+      "position": "Lead / Senior Software Engineer",
+      "url": "https://www.oagenius.com/",
+      "startDate": "2017-01-01",
+      "endDate": "2026-01-12",
+      "summary": "As the founding developer, I built the initial MVP from scratch and scaled the platform into a comprehensive inventory and order management system for Amazon and Walmart Marketplace sellers. Later contributed to the architectural migration to a modern serverless stack.",
+      "highlights": [
+        "Architected and developed the v1 platform using Node.js, Express, and MySQL, deployed on AWS EC2 and RDS.",
+        "Engineered a high-volume web crawling system using Redis to monitor real-time price and availability across diverse supplier websites.",
+        "Designed core inventory and order management logic specifically tailored for high-volume dropshipping workflows.",
+        "Collaborated on the v2 platform transition to a modern stack including TypeScript, React, and AWS Lambda.",
+        "Implemented scalable infrastructure using AWS CDK and SQS to handle increased throughput and multi-marketplace support (Walmart/Amazon).",
+        "Maintained and adapted specialized web scraping services written in Python and Go"
+      ]
+    },
+    {
+      "name": "Rosi Giving",
+      "position": "Chief Information Officer (CIO) / Founding Team",
+      "url": "https://rosigiving.com",
+      "startDate": "2021-06-01",
+      "summary": "Co-founded a non-profit fintech platform designed to centralize charitable giving and provide consolidated tax reporting. Led the technical strategy and product validation during the venture's participation in a premier university accelerator.",
+      "highlights": [
+        "Took part in the FAU Tech Runway accelerator program at Florida Atlantic University, focusing on lean startup methodology and market validation.",
+        "Defined the technical roadmap for the giving marketplace, including user community features and tax-receipt consolidation logic.",
+        "Managed an offshore development team in India, overseeing architectural decisions and ensuring high-quality delivery of product requirements.",
+        "Facilitated strategic meetings between stakeholders and technical teams to align business goals with software implementation."
+      ]
+    },
+    {
+      "name": "Digient",
+      "position": "Web Developer (Freelance)",
+      "url": "https://www.digient.co",
+      "startDate": "2016-02-01",
+      "endDate": "2016-12-01",
+      "summary": "Developed the backend tournament engine for the online multiplayer game Rummy Passion, handling the end-to-end lifecycle of competitive gaming events.",
+      "highlights": [
+        "Architected and implemented a tournament engine to manage scheduling, player registration, and automated game execution.",
+        "Integrated real-time communication between the frontend and game engine using Socket.io.",
+        "Developed prize distribution logic to automatically award winners at the conclusion of tournaments.",
+        "Utilized a technology stack consisting of Node.js, MySQL, and Redis for high-performance tournament data management."
+      ]
+    },
+    {
+      "name": "ambimax GmbH",
+      "position": "Web Developer (Freelance)",
+      "url": "https://www.ambimax.de",
+      "startDate": "2013-10-01",
+      "endDate": "2016-01-01",
+      "summary": "Collaborated as a freelance developer on multiple specialized backend and data-driven projects, focusing on web scraping and search engine optimization.",
+      "highlights": [
+        "Developed a web crawler and scraper using Node.js and PhantomJS to extract and store data from public websites in a MongoDB database.",
+        "Built a frontend dashboard utilizing the DataTables plugin to visualize and manage crawled website information.",
+        "Engineered a remote search API allowing for JSON data imports and high-performance indexing via Elasticsearch.",
+        "Implemented search and autosuggestion features for imported data using a stack of Node.js, MongoDB, and Elasticsearch."
+      ]
+    },
+    {
+      "name": "Abstract, s.r.o.",
+      "position": "Web Developer",
+      "url": "https://www.bydleni.cz",
+      "startDate": "2012-02-01",
+      "endDate": "2013-09-01",
+      "location": "Brno, South Moravia, Czechia",
+      "summary": "Focused on frontend development and real-time backend systems, specializing in JavaScript technologies and social platform customization.",
+      "highlights": [
+        "Developed JavaScript frontend applications using jQuery and Bootstrap, including a web-based customer support chat application.",
+        "Designed and implemented a real-time analytics system using Node.js for backend operations and Redis for high-performance data access and caching.",
+        "Customized websites based on the Elgg social networking platform.",
+        "Created a PHP-based Elgg module for social authentication via OAuth protocol integration (Facebook, Google, Twitter)."
+      ]
+    },
+    {
+      "name": "Informatica Feroviara SA",
+      "position": "Junior Computer Analyst",
+      "url": "https://infofer.ro/",
+      "startDate": "2010-03-01",
+      "endDate": "2012-01-01",
+      "summary": "Developed an application used for train scheduling to communicate train scheduling proposals between departments of railway circulation and keeping a database of such proposals. Provided technical support for deployed railway applications by answering tickets, analyzing issues, and troubleshooting applications.",
+      "highlights": [
+        "Developed a train scheduling communication application using C# and Microsoft SQL Server.",
+        "Managed a database of scheduling proposals to facilitate inter-departmental communication.",
+        "Resolved technical issues and provided troubleshooting for railway software via a ticketing system."
+      ]
+    }
+  ],
+  "volunteer": [],
+  "education": [
+    {
+      "institution": "Florida Atlantic University (FAU) Tech Runway",
+      "area": "Venture Development & Entrepreneurship",
+      "studyType": "Accelerator Program",
+      "startDate": "2021-06-01",
+      "endDate": "2021-12-01"
+    },
+    {
+      "institution": "Landmark Worldwide",
+      "area": "Team Management and Leadership Program (TMLP)",
+      "studyType": "Leadership Development",
+      "startDate": "2018-11-15",
+      "endDate": "2021-06-15",
+      "summary": "A two-year rigorous program focused on high-performance team dynamics, project management, and organizational leadership.",
+      "courses": [
+        "Communication: The Power to Create",
+        "Communication: Access to Power"
+      ]
+    },
+    {
+      "institution": "„Alexandru Ioan Cuza” University, Iași, Romania",
+      "area": "Computer Science",
+      "studyType": "Bachelor’s Degree",
+      "startDate": "2006-09-01",
+      "endDate": "2009-07-30",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "awards": [],
+  "certificates": [],
+  "publications": [],
+  "skills": [
+    {
+      "name": "Backend Development",
+      "level": "Master",
+      "keywords": [
+        "Node.js",
+        "TypeScript",
+        "Express",
+        "Go",
+        "Python",
+        "REST APIs",
+        "Socket.io",
+        "PHP"
+      ]
+    },
+    {
+      "name": "Frontend Development",
+      "level": "Advanced",
+      "keywords": [
+        "React",
+        "Remix",
+        "JavaScript (ES6+)",
+        "Mantine UI",
+        "Bootstrap",
+        "jQuery",
+        "HTML5/CSS3"
+      ]
+    },
+    {
+      "name": "Cloud & Infrastructure (AWS)",
+      "level": "Advanced",
+      "keywords": [
+        "AWS Lambda (Serverless)",
+        "CDK",
+        "SST",
+        "EC2",
+        "RDS",
+        "SQS",
+        "S3"
+      ]
+    },
+    {
+      "name": "Databases & Storage",
+      "level": "Advanced",
+      "keywords": ["PostgreSQL", "MySQL", "Redis", "MongoDB", "Elasticsearch"]
+    },
+    {
+      "name": "Browser & Extension Development",
+      "level": "Advanced",
+      "keywords": [
+        "Chrome Extensions (Manifest V3)",
+        "WebExtensions API",
+        "Content Scripts",
+        "Background Service Workers",
+        "Cross-Domain Messaging",
+        "DOM Manipulation"
+      ]
+    },
+    {
+      "name": "Specialized Engineering",
+      "level": "Master",
+      "keywords": [
+        "Web Scraping/Crawling",
+        "PhantomJS",
+        "Automated Repricing Engines",
+        "Inventory Management Systems",
+        "OAuth Implementation"
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "language": "Romanian",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "English",
+      "fluency": "Full professional proficiency"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Beginner"
+    }
+  ],
+  "interests": [],
+  "references": [],
+  "projects": [],
+  "meta": {
+    "version": "v1.0.0",
+    "canonical": "https://github.com/jsonresume/resume-schema/blob/v1.0.0/schema.json"
+  }
+}
